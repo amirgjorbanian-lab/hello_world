@@ -1,2 +1,2 @@
-# hello_world
-this repository is for practicing github
+# Python
+this repository is where i store my python checkpoints ! 
